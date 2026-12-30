@@ -10,6 +10,12 @@
 :root{color-scheme:dark;--bg:#090d16;--panel:#111a29;--panel2:#162235;--line:#26364d;--text:#edf4ff;--muted:#a8b8cc;--cyan:#5de1e6;--blue:#79a9ff;--green:#9de6b3;--amber:#ffd18a}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#183052 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(1120px,92%);margin:auto}.top{position:sticky;top:0;z-index:5;background:#090d16eF;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px}.brand{font-weight:850;letter-spacing:.08em}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:16px;flex-wrap:wrap;font-size:.86rem}.hero{padding:76px 0 48px}.eyebrow{color:var(--cyan);font-weight:750;text-transform:uppercase;letter-spacing:.16em;font-size:.76rem}.hero h1{font-size:clamp(2.2rem,6vw,4.7rem);line-height:1.04;max-width:850px;margin:14px 0}.hero p{max-width:760px;color:var(--muted);font-size:1.1rem}.chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.chip{border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:#c5d7eb;font-size:.8rem;background:#111a29}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.card{background:linear-gradient(145deg,#142033,#0f1725);border:1px solid var(--line);border-radius:18px;padding:20px}.stat{grid-column:span 3}.stat b{display:block;color:var(--cyan);font-size:1.55rem}.stat small{color:var(--muted)}section{padding:34px 0;scroll-margin-top:78px}h2{font-size:clamp(1.55rem,3vw,2.25rem);margin:0 0 10px}h3{margin:0 0 8px;font-size:1.08rem}p{margin:8px 0 12px}.muted{color:var(--muted)}.two{grid-column:span 6}.three{grid-column:span 4}.full{grid-column:1/-1}.tag{display:inline-block;border:1px solid #31516b;border-radius:7px;padding:2px 8px;color:var(--cyan);font-size:.75rem;margin:2px}.list{padding-left:20px;margin:8px 0}.list li{margin:5px 0}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:13px}table{border-collapse:collapse;width:100%;min-width:580px;background:#0f1725}th,td{text-align:left;padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#17263b;color:#dceaff;font-size:.88rem}td{color:#c5d2e2;font-size:.92rem}tr:last-child td{border-bottom:0}.flow{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:14px 0}.node{background:#172a40;border:1px solid #31516b;border-radius:10px;padding:10px 13px;text-align:center;font-size:.88rem}.arrow{color:var(--cyan);font-weight:900}.callout{border-left:3px solid var(--cyan);padding:12px 16px;background:#102033;border-radius:0 10px 10px 0;color:#d5e5f7}.phase{border-left:2px solid #31516b;padding:0 0 20px 18px;margin-left:8px;position:relative}.phase:before{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--cyan);left:-6px;top:6px}.phase:last-child{padding-bottom:0}.phase b{color:var(--cyan)}.footer{padding:38px 0 60px;color:var(--muted);border-top:1px solid var(--line);margin-top:35px}.small{font-size:.83rem}.kpi{color:var(--green);font-weight:750}.warning{color:var(--amber)}.toc{display:flex;gap:8px;flex-wrap:wrap}.toc a{border:1px solid var(--line);border-radius:9px;padding:7px 10px;background:#111a29;font-size:.82rem}
 @media(max-width:760px){.nav{align-items:flex-start;padding:12px 0;flex-direction:column}.navlinks{gap:9px}.hero{padding:48px 0 30px}.stat{grid-column:span 6}.two,.three{grid-column:1/-1}.card{padding:16px}section{padding:25px 0}}
+
+/* Playable prototype */
+.game-shell{background:linear-gradient(145deg,#101f32,#0a1320);border:1px solid #31516b;border-radius:20px;padding:16px;margin:18px 0 30px;box-shadow:0 18px 60px #0006}
+.game-head{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.game-head h2{margin:0}.game-hud{display:flex;gap:8px;flex-wrap:wrap}.game-pill{background:#0b1726;border:1px solid #34516d;border-radius:999px;padding:5px 11px;font-size:.82rem;color:#cdeaff}
+#skyGame{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:13px;background:#87c9e8;border:1px solid #34516d;touch-action:none}
+.game-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:12px}.game-pad{display:grid;grid-template-columns:repeat(3,48px);grid-template-rows:repeat(2,42px);gap:5px}.game-btn{border:1px solid #3b607c;background:#19314a;color:#eaf7ff;border-radius:10px;font-weight:750;padding:9px 13px;touch-action:none}.game-btn:active{background:#24618a}.game-actions{display:flex;gap:8px;flex-wrap:wrap}.game-note{color:#a8bdd2;font-size:.85rem;margin:10px 0 0}
 </style>
 </head>
 <body>
@@ -24,6 +30,25 @@
 <div class="wrap grid">
 <div class="card stat"><b>9</b><small>Core technical domains</small></div><div class="card stat"><b>12</b><small>Major system modules</small></div><div class="card stat"><b>6</b><small>Production phases</small></div><div class="card stat"><b>30 FPS</b><small>Initial mobile performance target</small></div>
 </div>
+
+<section id="play"><div class="wrap">
+<div class="eyebrow">Playable demo / browser prototype</div>
+<div class="game-shell">
+<div class="game-head"><div><h2>Prism City: Sky Explorer</h2><p class="muted" style="margin:2px 0 10px">Explore the city, collect 8 sky crystals and reach the glowing beacon.</p></div><div class="game-hud"><span class="game-pill" id="skyScore">Crystals: 0 / 8</span><span class="game-pill" id="skyMode">Mode: Ground</span></div></div>
+<canvas id="skyGame" width="960" height="540" aria-label="Playable isometric city exploration game"></canvas>
+<div class="game-controls">
+<div class="game-pad" aria-label="Movement controls">
+<button class="game-btn" data-move="up" style="grid-column:2">▲</button>
+<button class="game-btn" data-move="left" style="grid-column:1;grid-row:2">◀</button>
+<button class="game-btn" data-move="down" style="grid-column:2;grid-row:2">▼</button>
+<button class="game-btn" data-move="right" style="grid-column:3;grid-row:2">▶</button>
+</div>
+<div class="game-actions"><button class="game-btn" id="flyBtn">Take off / Land</button><button class="game-btn" id="boostBtn">Glide boost</button><button class="game-btn" id="resetSky">Restart</button></div>
+</div>
+<p class="game-note">Keyboard: WASD / arrow keys to move · Space to fly/land · Shift to glide faster. On mobile, use the direction pad. This is an original, lightweight browser-game prototype.</p>
+<p id="skyMessage" role="status" aria-live="polite" class="game-note">Find the glowing crystals around the rooftops.</p>
+</div>
+</div></section>
 <section id="overview"><div class="wrap"><div class="eyebrow">01 / Product definition</div><h2>Vision, scope and design pillars</h2><p class="muted">Create an original superhero-style sandbox experience. The design takes broad inspiration from open-world game conventions; it does not copy another game's characters, story, map, assets, code or branding.</p><div class="grid">
 <div class="card two"><h3>Core pillars</h3><ul class="list"><li><b>Freedom:</b> explore a connected city and discover locations.</li><li><b>Responsive movement:</b> ground traversal transitions cleanly into aerial movement.</li><li><b>Reactive world:</b> NPCs and environment respond to safe, scripted gameplay events.</li><li><b>Readable action:</b> clear effects, feedback and controls on small screens.</li><li><b>Performance:</b> scalable quality settings and bounded simulation cost.</li></ul></div>
 <div class="card two"><h3>First release scope</h3><ul class="list"><li>One compact city district with 3–5 landmarks.</li><li>One playable character and a small ability set.</li><li>Ground movement, jump, glide and controlled flight.</li><li>Ambient civilian NPCs and simple traffic.</li><li>Interactive props and staged building damage.</li><li>Save/load, settings, pause and tutorial.</li></ul></div>
@@ -112,4 +137,81 @@
 </div><p class="callout" style="margin-top:16px"><b>Blueprint status:</b> This is a design and implementation plan, not a finished game, tested build or claim about another game's internal code. Engine-specific implementation should begin after the engine and target-device baseline are confirmed.</p></div></section>
 </main>
 <footer class="footer"><div class="wrap"><b>OPEN WORLD LAB · TECHNICAL BLUEPRINT</b><p class="small">Original game-development planning document. Inspired by broad open-world design patterns; no proprietary game assets or source code are included.</p><p class="small">Version 1.0 · Mobile-first technical plan</p><a href="#top">Back to top ↑</a></div></footer>
+
+<script>
+(()=> {
+const canvas=document.getElementById('skyGame'); if(!canvas)return;
+const ctx=canvas.getContext('2d'), W=960,H=540;
+const player={x:480,y:360,z:0,vx:0,vy:0};
+let flying=false,boost=false,score=0,keys={},touch={},won=false,last=0;
+const crystals=[{x:155,y:175},{x:330,y:100},{x:520,y:190},{x:770,y:120},{x:840,y:330},{x:640,y:420},{x:350,y:400},{x:115,y:360}].map(p=>({...p,taken:false}));
+const buildings=[];
+for(let row=0;row<4;row++)for(let col=0;col<7;col++){
+ const x=75+col*125+(row%2)*35,y=95+row*105;
+ if((col+row)%4===0)continue;
+ buildings.push({x,y,w:65+(col%3)*9,h:45+(row%2)*12,t:55+(col*row%3)*18,c:['#3a6686','#456f8c','#527b91','#365b7b'][(col+row)%4]});
+}
+const iso=(x,y)=>({x:480+(x-480)*.92-(y-270)*.18,y:270+(y-270)*.66+(x-480)*.12});
+function drawDiamond(x,y,r,color){ctx.beginPath();ctx.moveTo(x,y-r);ctx.lineTo(x+r,y);ctx.lineTo(x,y+r);ctx.lineTo(x-r,y);ctx.closePath();ctx.fillStyle=color;ctx.fill();ctx.strokeStyle='#eaffff';ctx.lineWidth=2;ctx.stroke()}
+function reset(){player.x=480;player.y=360;player.z=0;player.vx=player.vy=0;flying=false;score=0;won=false;crystals.forEach(c=>c.taken=false);message('Find the glowing crystals around the rooftops.');hud()}
+function message(s){document.getElementById('skyMessage').textContent=s}
+function hud(){document.getElementById('skyScore').textContent='Crystals: '+score+' / 8';document.getElementById('skyMode').textContent='Mode: '+(flying?'Flying':'Ground')}
+function toggleFly(){if(won)return;flying=!flying;player.z=flying?38:0;hud();message(flying?'You are airborne. Glide between the rooftops!':'Back on the city streets.')}
+document.getElementById('flyBtn').addEventListener('click',toggleFly);
+document.getElementById('boostBtn').addEventListener('pointerdown',()=>boost=true);
+['pointerup','pointercancel','pointerleave'].forEach(e=>document.getElementById('boostBtn').addEventListener(e,()=>boost=false));
+document.getElementById('resetSky').addEventListener('click',reset);
+document.querySelectorAll('[data-move]').forEach(b=>{const k=b.dataset.move;b.addEventListener('pointerdown',e=>{e.preventDefault();touch[k]=true;b.setPointerCapture(e.pointerId)});['pointerup','pointercancel','lostpointercapture'].forEach(ev=>b.addEventListener(ev,()=>touch[k]=false))});
+window.addEventListener('keydown',e=>{keys[e.key.toLowerCase()]=true;if(e.code==='Space'){e.preventDefault();if(!e.repeat)toggleFly()}if(e.key==='Shift')boost=true});
+window.addEventListener('keyup',e=>{keys[e.key.toLowerCase()]=false;if(e.key==='Shift')boost=false});
+function pressed(a){return !!(keys[a]||touch[a])}
+function update(dt){
+ if(won)return;
+ let dx=(pressed('d')||pressed('arrowright')||pressed('right')?1:0)-(pressed('a')||pressed('arrowleft')||pressed('left')?1:0);
+ let dy=(pressed('s')||pressed('arrowdown')||pressed('down')?1:0)-(pressed('w')||pressed('arrowup')||pressed('up')?1:0);
+ const len=Math.hypot(dx,dy)||1;dx/=len;dy/=len;
+ const speed=(flying?205:145)*(boost?1.55:1);
+ player.vx+=(dx*speed-player.vx)*Math.min(1,dt*8);player.vy+=(dy*speed-player.vy)*Math.min(1,dt*8);
+ player.x+=player.vx*dt;player.y+=player.vy*dt;
+ player.x=Math.max(35,Math.min(925,player.x));player.y=Math.max(60,Math.min(505,player.y));
+ crystals.forEach(c=>{if(!c.taken&&Math.hypot(player.x-c.x,player.y-c.y)<27+(flying?10:0)){c.taken=true;score++;hud();message('Crystal collected! '+score+' of 8.');}});
+ if(score===8&&!won){won=true;message('All crystals found! You completed the Sky Explorer challenge.');}
+}
+function draw(){
+ ctx.clearRect(0,0,W,H);
+ const sky=ctx.createLinearGradient(0,0,0,H);sky.addColorStop(0,'#76bce1');sky.addColorStop(.65,'#c8e5df');sky.addColorStop(1,'#e7d9b7');ctx.fillStyle=sky;ctx.fillRect(0,0,W,H);
+ // distant skyline
+ for(let i=0;i<16;i++){let x=i*68-15,h=45+(i*37%105);ctx.fillStyle='#668da4';ctx.globalAlpha=.32;ctx.fillRect(x,180-h,45,h);ctx.globalAlpha=1}
+ // park and roads
+ ctx.fillStyle='#80ae83';ctx.fillRect(0,260,W,280);
+ ctx.fillStyle='#536c79';ctx.beginPath();ctx.moveTo(0,360);ctx.lineTo(960,245);ctx.lineTo(960,315);ctx.lineTo(0,440);ctx.fill();
+ ctx.strokeStyle='#d9d7ad';ctx.lineWidth=3;ctx.setLineDash([18,16]);ctx.beginPath();ctx.moveTo(0,399);ctx.lineTo(960,280);ctx.stroke();ctx.setLineDash([]);
+ // buildings in depth order
+ buildings.slice().sort((a,b)=>a.y-b.y).forEach(b=>{
+  let p=iso(b.x,b.y),x=p.x,y=p.y;
+  ctx.fillStyle='#27465d';ctx.fillRect(x,y-b.t,b.w,b.t);
+  ctx.fillStyle=b.c;ctx.beginPath();ctx.moveTo(x,y-b.t);ctx.lineTo(x+17,y-b.t-13);ctx.lineTo(x+b.w+17,y-b.t-13);ctx.lineTo(x+b.w,y-b.t);ctx.fill();
+  ctx.fillStyle='#24435d';ctx.beginPath();ctx.moveTo(x+b.w,y-b.t);ctx.lineTo(x+b.w+17,y-b.t-13);ctx.lineTo(x+b.w+17,y-13);ctx.lineTo(x+b.w,y);ctx.fill();
+  ctx.fillStyle='#a9dce5';for(let wy=y-b.t+12;wy<y-8;wy+=19)for(let wx=x+10;wx<x+b.w-8;wx+=19){ctx.fillRect(wx,wy,8,10)}
+  ctx.fillStyle='#244b61';ctx.fillRect(x+8,y-b.t-5,b.w-16,5);
+ });
+ // beacon
+ const be=iso(480,80);ctx.save();ctx.globalAlpha=.2;ctx.fillStyle='#fff2a6';ctx.beginPath();ctx.arc(be.x,be.y,40+Math.sin(Date.now()/260)*5,0,Math.PI*2);ctx.fill();ctx.restore();drawDiamond(be.x,be.y-12,12,'#fff2a6');
+ crystals.forEach(c=>{if(c.taken)return;let p=iso(c.x,c.y),bob=Math.sin(Date.now()/230+c.x)*5;ctx.save();ctx.shadowColor='#a7ffff';ctx.shadowBlur=18;drawDiamond(p.x,p.y-10+bob,10,'#55f2e7');ctx.restore()});
+ // player
+ const pp=iso(player.x,player.y),py=pp.y-player.z;
+ ctx.fillStyle='#1b3c4d55';ctx.beginPath();ctx.ellipse(pp.x,pp.y+5,13,6,0,0,Math.PI*2);ctx.fill();
+ if(flying){ctx.strokeStyle='#c8ffff';ctx.lineWidth=3;ctx.beginPath();ctx.arc(pp.x,py,22+Math.sin(Date.now()/100)*3,0,Math.PI*2);ctx.stroke()}
+ ctx.fillStyle='#f1c48c';ctx.beginPath();ctx.arc(pp.x,py-18,8,0,Math.PI*2);ctx.fill();
+ ctx.fillStyle='#146b83';ctx.fillRect(pp.x-8,py-10,16,23);
+ ctx.fillStyle='#e6f7ff';ctx.fillRect(pp.x-7,py+13,5,10);ctx.fillRect(pp.x+2,py+13,5,10);
+ ctx.fillStyle='#15354a';ctx.fillRect(pp.x-10,py-22,20,4);
+ // compass and hint
+ ctx.fillStyle='#102438bb';ctx.fillRect(15,15,190,48);ctx.fillStyle='#eaf7ff';ctx.font='14px system-ui';ctx.fillText('SKY EXPLORER  •  PRISM CITY',27,35);ctx.fillStyle='#bce4f1';ctx.font='12px system-ui';ctx.fillText(flying?'FLIGHT ACTIVE':'EXPLORE THE DISTRICT',27,53);
+ if(won){ctx.fillStyle='#06111dcc';ctx.fillRect(260,205,440,115);ctx.fillStyle='#dffcff';ctx.font='bold 27px system-ui';ctx.textAlign='center';ctx.fillText('CHALLENGE COMPLETE',480,252);ctx.font='15px system-ui';ctx.fillText('All 8 sky crystals collected',480,282);ctx.textAlign='left'}
+}
+function loop(t){const dt=Math.min(.04,(t-last)/1000||0);last=t;update(dt);draw();requestAnimationFrame(loop)}
+hud();requestAnimationFrame(loop);
+})();
+</script>
 </body></html>
